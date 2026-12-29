@@ -16,7 +16,7 @@
 :root{
   --explore-accent:#245C83;--explore-text:#245C83;--explore-tint:#EEF4F8;
   --experiment-accent:#B66030;--experiment-text:#93491F;--experiment-tint:#FBF2EC;
-  --empower-accent:#A77B43;--empower-text:#84612E;--empower-tint:#FAF5EA;
+  --empower-accent:#79469A;--empower-text:#63357E;--empower-tint:#F4EDF8;
   --participate-accent:#287D6D;--participate-text:#21695B;--participate-tint:#EDF7F3;
 }
 :is(#explore,nav a[href="#explore"],main > section:not([id]) article.card:has(>a[href="#explore"])){
@@ -33,13 +33,13 @@
 }
 /* Visible in navigation, without relying solely on color. */
 nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studies"]){
-  color:var(--universe-text);font-weight:700;
-  box-shadow:inset 0 -2px var(--universe-accent);
-  padding-block:4px;
+  color:#fff;font-weight:700;background:var(--universe-text);
+  box-shadow:inset 0 -3px var(--universe-accent);
+  padding:5px 9px;border-radius:4px;
 }
 nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studies"]):hover,
 nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studies"]):focus-visible{
-  background:var(--universe-tint);
+  background:var(--universe-text);filter:brightness(.9);
 }
 :is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) > .wrap > .eyebrow,
 :is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) > .wrap > h2{
@@ -77,6 +77,19 @@ nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studie
   color:var(--participate-text)!important;
   border-color:#fff!important;
   box-shadow:inset 0 -4px var(--participate-accent);
+}
+
+/* Stronger visual separation of Experiment and Empower. */
+#experiment{background:var(--experiment-tint)}
+#empower{--gold:var(--empower-accent)}
+#empower .tt-work{--gold:var(--empower-accent)}
+#empower :is(.eyebrow,.status,.tt-sub),
+#empower .tt-scenario[open]>summary,
+#experiment :is(.eyebrow,.status){color:var(--universe-text)}
+#empower .tt-choice{background:var(--empower-tint)}
+#empower .tt-facts p{background:var(--empower-tint)}
+@media(max-width:700px){
+  nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studies"]){padding:4px 7px}
 }
 </style></head><body><header><nav aria-label="Navigation"><a class="brand" href="#home">TEST &amp; TRY Lab</a><a href="#explore">Explore</a><a href="#experiment">Experiment</a><a href="#empower">Empower</a><a href="#studies">Participate</a><a href="#about" data-fr="À propos" data-en="About">À propos</a><button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button></nav></header>
 <main><section class="hero" id="home"><div class="eyebrow">Research in action</div><h1>TEST &amp; TRY Lab</h1><p class="tag">Explore. Experiment. Empower.</p><p>An independent academic space by Christine PETR</p><p style="margin-top:28px"><a class="button" style="background:white;color:#234650;border-color:white" href="#studies" data-fr="Participer à la recherche" data-en="Take part in research">Participer à la recherche</a></p></section>
