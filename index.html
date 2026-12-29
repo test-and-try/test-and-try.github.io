@@ -10,6 +10,74 @@
 #explore > .wrap > .grid > .card p.research-topic{margin:0 0 3px;color:var(--ink)}
 #explore > .wrap > .grid > .card p.research-reference{margin:0 0 0 18px;font-weight:400}
 #explore > .wrap > .grid > .card .research-reference .link{display:inline;margin:0;font-weight:400;color:var(--muted);text-underline-offset:2px}
+
+/* TEST & TRY Lab — section identities (FR / EN).
+   The study application and its embedded document remain untouched. */
+:root{
+  --explore-accent:#245C83;--explore-text:#245C83;--explore-tint:#EEF4F8;
+  --experiment-accent:#B66030;--experiment-text:#93491F;--experiment-tint:#FBF2EC;
+  --empower-accent:#A77B43;--empower-text:#84612E;--empower-tint:#FAF5EA;
+  --participate-accent:#287D6D;--participate-text:#21695B;--participate-tint:#EDF7F3;
+}
+:is(#explore,nav a[href="#explore"],main > section:not([id]) article.card:has(>a[href="#explore"])){
+  --universe-accent:var(--explore-accent);--universe-text:var(--explore-text);--universe-tint:var(--explore-tint);
+}
+:is(#experiment,nav a[href="#experiment"],main > section:not([id]) article.card:has(>a[href="#experiment"])){
+  --universe-accent:var(--experiment-accent);--universe-text:var(--experiment-text);--universe-tint:var(--experiment-tint);
+}
+:is(#empower,nav a[href="#empower"],main > section:not([id]) article.card:has(>a[href="#empower"])){
+  --universe-accent:var(--empower-accent);--universe-text:var(--empower-text);--universe-tint:var(--empower-tint);
+}
+:is(#participate,#studies,#findings,#suggestions,nav a[href="#studies"]){
+  --universe-accent:var(--participate-accent);--universe-text:var(--participate-text);--universe-tint:var(--participate-tint);
+}
+/* Visible in navigation, without relying solely on color. */
+nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studies"]){
+  color:var(--universe-text);font-weight:700;
+  box-shadow:inset 0 -2px var(--universe-accent);
+  padding-block:4px;
+}
+nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studies"]):hover,
+nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studies"]):focus-visible{
+  background:var(--universe-tint);
+}
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) > .wrap > .eyebrow,
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) > .wrap > h2{
+  color:var(--universe-text);
+}
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions).tinted{
+  background:var(--universe-tint);
+}
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) .card,
+main > section:not([id]) article.card:has(>a:is([href="#explore"],[href="#experiment"],[href="#empower"])){
+  border-top-color:var(--universe-accent);
+}
+main > section:not([id]) article.card:has(>a:is([href="#explore"],[href="#experiment"],[href="#empower"])){
+  background:var(--universe-tint);
+}
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) .card > h3,
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) .card > .eyebrow,
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) .card > .status,
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) .card > .link,
+main > section:not([id]) article.card:has(>a:is([href="#explore"],[href="#experiment"],[href="#empower"])) > :is(h3,.eyebrow,.link){
+  color:var(--universe-text);
+}
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) .button{
+  background:var(--universe-text);border-color:var(--universe-text);color:#fff;
+}
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) .button:hover{
+  filter:brightness(.92);
+}
+:is(#explore,#experiment,#empower,#participate,#studies,#findings,#suggestions) :focus-visible,
+nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studies"]):focus-visible{
+  outline-color:var(--universe-text);
+}
+/* Participation is also signposted on the main hero CTA. */
+#home a.button[href="#studies"]{
+  color:var(--participate-text)!important;
+  border-color:#fff!important;
+  box-shadow:inset 0 -4px var(--participate-accent);
+}
 </style></head><body><header><nav aria-label="Navigation"><a class="brand" href="#home">TEST &amp; TRY Lab</a><a href="#explore">Explore</a><a href="#experiment">Experiment</a><a href="#empower">Empower</a><a href="#studies">Participate</a><a href="#about" data-fr="À propos" data-en="About">À propos</a><button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button></nav></header>
 <main><section class="hero" id="home"><div class="eyebrow">Research in action</div><h1>TEST &amp; TRY Lab</h1><p class="tag">Explore. Experiment. Empower.</p><p>An independent academic space by Christine PETR</p><p style="margin-top:28px"><a class="button" style="background:white;color:#234650;border-color:white" href="#studies" data-fr="Participer à la recherche" data-en="Take part in research">Participer à la recherche</a></p></section>
 <section class="tinted" id="participate"><div class="wrap"><div class="eyebrow">Participatory research</div><h2>Your opinion matters.</h2><p data-fr="Participez à des études courtes, découvrez les résultats et contribuez à de nouvelles questions scientifiques." data-en="Take part in short studies, discover the findings and contribute to new research questions.">Participez à des études courtes, découvrez les résultats et contribuez à de nouvelles questions scientifiques.</p><a class="button" href="#studies" data-fr="Décisions hôtelières · Accéder aux deux prétests →" data-en="Hotel decisions · Open the two pilots →">Décisions hôtelières · Accéder aux deux prétests →</a><div class="grid three"><article class="card"><div class="status" data-fr="Étude en préparation" data-en="Study in preparation">Étude en préparation</div><h3 data-fr="Face aux défis environnementaux, jusqu’où renonceriez-vous à vos vacances ?" data-en="Faced with environmental challenges, how far would you be prepared to give up your holidays?">Face aux défis environnementaux, jusqu’où renonceriez-vous à vos vacances ?</h3><p class="small" data-fr="Sobriété et tourisme · ouverture à annoncer" data-en="Sufficiency and tourism · opening date to be announced">Sobriété et tourisme · ouverture à annoncer</p><a class="link" href="#sobriete-tourisme" data-fr="Découvrir l’étude →" data-en="Explore the study →">Découvrir l’étude →</a></article><article class="card gold"><div class="eyebrow">Research findings</div><h3 data-fr="Résultats & réactions" data-en="Findings & reactions">Résultats &amp; réactions</h3><p data-fr="Découvrez les enseignements des travaux de recherche, les résultats des études flash et contribuez à leur discussion." data-en="Discover research insights and flash-study findings, and contribute to their discussion.">Découvrez les enseignements des travaux de recherche, les résultats des études flash et contribuez à leur discussion.</p><a class="link" href="#findings" data-fr="Consulter les résultats →" data-en="View findings →">Consulter les résultats →</a></article><article class="card gold"><div class="eyebrow">Your suggestions</div><h3 data-fr="Vos suggestions" data-en="Your suggestions">Vos suggestions</h3><p data-fr="Proposez des sujets de recherche, des idées d’expérimentation, des ressources ou des collaborations." data-en="Suggest research topics, experiments, resources or collaborations.">Proposez des sujets de recherche, des idées d’expérimentation, des ressources ou des collaborations.</p><a class="link" href="#suggestions" data-fr="Proposer une idée →" data-en="Suggest an idea →">Proposer une idée →</a></article></div></div></section>
