@@ -12,3 +12,7 @@ Utiliser le modèle tools/resultats.py et comparer au poster patrimoine. Le mod�
 - Bandeau inférieur avec résultat ou question de médiation en 24 pt gras, commentaire en 17 pt et sources vérifiées en 14,5 pt. Citer les travaux discrètement. Distinguer une note exploratoire d’un article publié.
 - Générer et vérifier les aperçus avec `python tools/resultats.py affiche.pdf`. Contrôler aussi les marges, couleurs, alignements et coupures visuellement, côte à côte sur ordinateur et mobile.
 - Conserver les liens vers les articles et mini-rapports. Chaque affiche cliquable ouvre son PDF. Éviter les titres répétés et les consignes d’agrandissement sous les visuels. Actualiser les deux langues, les versions des liens et toute copie liée.
+
+## Research Methods
+
+Les fiches de méthode reprennent les dimensions, marges et niveaux de texte des résultats, avec la palette Experiment. Bandeaux terre cuite #93491F, fond #FBF2EC et libellé TEST & TRY LAB / RESEARCH METHODS. Conserver la distinction entre travaux publiés et illustrations pédagogiques. Prévoir un aperçu cliquable vers le PDF, une question et un outil en français et anglais dans une fiche repliée. Les notes des utilisateurs restent locales.
