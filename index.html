@@ -412,7 +412,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 const params=new URLSearchParams(location.search),study=params.get('study');
 document.getElementById('lang').addEventListener('click',()=>{
- document.querySelectorAll('#studies a.button').forEach(a=>a.href='?study='+new URL(a.href).searchParams.get('study')+'&lang='+language);
+ document.querySelectorAll('#studies a.button[href*="study="]').forEach(a=>a.href='?study='+new URL(a.href).searchParams.get('study')+'&lang='+language);
  const alert=document.getElementById('sobriety-alert');document.querySelectorAll('.rsn-link').forEach(el=>el.href='reseaux.html?lang='+language);if(alert)alert.href=language==='fr'?alert.dataset.alertFr:alert.dataset.alertEn;
 });
 if(params.get('lang')==='en')document.getElementById('lang').click();
