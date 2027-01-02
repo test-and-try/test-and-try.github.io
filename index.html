@@ -96,8 +96,9 @@ nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studie
 /* Current studies: upcoming tourism study apart from the two hotel pilots. */
 #studies .study-grid{
   align-items:start;
-  grid-template-areas:"upcoming hotel-a" "upcoming hotel-b" "upcoming hotel-note";
+  grid-template-areas:"rsn hotel-a" "upcoming hotel-b" "upcoming hotel-note";
 }
+#studies #usages-reseaux{grid-area:rsn}
 #studies .study-forthcoming{grid-area:upcoming;background:#f5f7f6;border-top-color:#8ba19a}
 #studies .study-forthcoming>.status{color:#52666b}
 #studies .study-question{font-weight:700;color:var(--ink)}
@@ -106,7 +107,7 @@ nav a:is([href="#explore"],[href="#experiment"],[href="#empower"],[href="#studie
 #studies .study-hotel-note{grid-area:hotel-note}
 #studies .study-hotel-note p{margin:0 0 8px}
 @media(max-width:700px){
-  #studies .study-grid{grid-template-areas:"upcoming" "hotel-a" "hotel-b" "hotel-note"}
+  #studies .study-grid{grid-template-areas:"rsn" "upcoming" "hotel-a" "hotel-b" "hotel-note"}
 }
 
 /* Alert enrollment is separate from the hotel-pilot buttons and response datasets. */
